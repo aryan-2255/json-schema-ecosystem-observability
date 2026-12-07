@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-11-23T20:49:48.654Z",
+  "timestamp": "2026-12-07T22:26:49.474Z",
   "metrics": [
     {
       "name": "ajv_weekly_downloads",
-      "value": 546687013,
+      "value": 569126418,
       "source": "npm",
       "description": "Weekly download count for the ajv JSON Schema validator"
     },
     {
       "name": "github_json_schema_topic_repos",
-      "value": 5445,
+      "value": 5801,
       "source": "github",
       "description": "Number of public GitHub repositories tagged with the json-schema topic"
     },
     {
       "name": "pypi_jsonschema_weekly_downloads",
-      "value": 162319932,
+      "value": 182500376,
       "source": "pypi",
       "description": "Weekly download count for the jsonschema Python package"
     }
